@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f8f5">
+  <meta name="description" content="Ответьте на 10 вопросов и получите три персональных набора ухода за кожей с описаниями, ценами и ссылками на средства.">
+  <title>SkinMatch — уход, который подходит вам</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./app.js"></script>
+</head>
+<body>
+  <div class="shell">
+    <header class="header">
+      <a class="logo" href="#home" aria-label="SkinMatch — на главную"><span class="logo-mark">✳</span> SkinMatch<span class="logo-dot">.</span></a>
+      <nav class="header-nav" aria-label="Основная навигация">
+        <a href="#how">Как это работает</a>
+        <a href="#quiz" class="nav-cta">Пройти опрос</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero" aria-labelledby="hero-title">
+        <div class="hero-content">
+          <div class="eyebrow"><span class="eyebrow-line"></span> Ваш уход начинается здесь</div>
+          <h1 id="hero-title">Забота о коже <em>по вашим правилам.</em></h1>
+          <p class="hero-lead">Расскажите немного о своей коже — и мы соберём для вас три варианта ежедневного ухода: от доступного до премиального.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#quiz">Подобрать уход</a>
+            <span class="hero-time"><span class="clock-icon" aria-hidden="true">◷</span> 10 вопросов · около 3 минут</span>
+          </div>
+          <div class="hero-footnote">Без регистрации и сложных терминов</div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
+          <div class="bottle bottle-tall"><span class="bottle-cap"></span><span class="bottle-body"><span class="bottle-symbol">✳</span><span class="bottle-brand">SkinMatch</span><span class="bottle-sub">daily care</span></span></div>
+          <div class="bottle bottle-short"><span class="bottle-cap"></span><span class="bottle-body"><span class="bottle-symbol">✳</span><span class="bottle-brand">SkinMatch</span><span class="bottle-sub">skin ritual</span></span></div>
+          <div class="art-label art-label-bottom">Создано для вас, шаг за шагом</div>
+        </div>
+      </section>
+
+      <section id="how" class="how section" aria-labelledby="how-title">
+        <div class="section-heading"><span class="section-kicker">Просто и понятно</span><h2 id="how-title">Уход, в котором всё на своём месте</h2></div>
+        <div class="steps">
+          <div class="step"><span class="step-icon">01</span><h3>Расскажите о коже</h3><p>Ответьте на 10 коротких вопросов о типе кожи, ощущениях и целях ухода.</p></div>
+          <div class="step"><span class="step-icon">02</span><h3>Получите подбор</h3><p>Правила подбора сопоставят ответы с очищением, сывороткой, кремами и дневной защитой.</p></div>
+          <div class="step"><span class="step-icon">03</span><h3>Выберите свой бюджет</h3><p>Сравните три набора по пять средств с примерными ценами и ссылками на покупку.</p></div>
+        </div>
+      </section>
+
+      <section id="quiz" class="quiz-section section" aria-labelledby="quiz-section-title">
+        <div class="quiz-intro"><span class="section-kicker">Персональный подбор</span><h2 id="quiz-section-title">Найдём вашу формулу ухода</h2><p>Выбирайте ответ, который ближе всего описывает вашу кожу сейчас.</p></div>
+        <div id="quiz-app" class="quiz-card" aria-live="polite"></div>
+      </section>
+    </main>
+
+    <footer class="footer"><div class="footer-brand">✳ SkinMatch.</div><p>Подбор носит информационный характер. При выраженных проблемах кожи обратитесь к дерматологу.</p><span>Цены ориентировочные и могут меняться в магазинах.</span></footer>
+  </div>
+</body>
+</html>
